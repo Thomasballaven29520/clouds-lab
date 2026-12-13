@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-e6n357rska-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-511417-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-73752f",
+    "chat_replies": 3,
+    "instance": "bc2cb6b1",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be the mused perperaince your good\nOxt pleasure with her be degiver and without",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "cf6947ad",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
